@@ -1,0 +1,13 @@
+<!--
+.csproj file is an XML file that contains information about your project, such as its dependecies, build configuration, target framework etc.
+-->
+
+<Project Sdk="Microsoft.NET.Sdk.Web">   <!--Specifies the SDK that the project will use.-->
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>               <!--Defines target framework that the project is built against.-->
+    <Nullable>enable</Nullable> 	                        <!--Enables nullable reference type for the project-->
+    <ImplicitUsings>enable</ImplicitUsings>                 <!--Automatically incules commonly used using directives (e.g. System, System.Collections.Generic, System.Linq)-->
+  </PropertyGroup>
+
+</Project>
